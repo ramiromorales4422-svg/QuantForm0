@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+statsmodels
+polars
+pyarrow
+mlflow
+pytest
+matplotlib
