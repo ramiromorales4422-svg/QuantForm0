@@ -163,10 +163,7 @@ results/                 out_of_sample_trades.csv (every out-of-sample trade, in
 ```
 Data: 1-minute bars from HistData.com (not redistributed). Convert them with `scripts/build_parquet.py`.
 
-## Who did what
-
-- **Me (Ramiro):** the trading ideas, from my own discretionary forex trading and from friends' rules; the hypotheses to test, including most rejected ideas; the calls on what to keep, drop and run live; and running the EA on the demo account.
-- **Claude (AI):** wrote most of the code, proposed many of the tests and statistical checks (out-of-sample pass bars, placebo and regime controls, clustered errors, Deflated Sharpe), and ran the analyses.
+Over the course of development of this algorithm, I manufactured the trading ideas from my own discretionary forex trading and from friends' rules; the hypotheses to test, including most rejected ideas; the calls on what to keep, drop and run live; and running the EA on the demo account. Claude Code (AI) wrote most of the code, proposed many of the tests and statistical checks (out-of-sample pass bars, placebo and regime controls, clustered errors, Deflated Sharpe), and ran the analyses. The ideas were all mine.
 
 I can walk through any decision in this repo. Feedback on the validation method is very welcome.
 
